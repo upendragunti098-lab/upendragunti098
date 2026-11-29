@@ -22,12 +22,9 @@ I am a results-driven Data Analyst with experience in:
 
 ## 📊 Projects (Coming Soon)
 - SQL Data Analysis Portfolio
-- Power BI Sales Dashboard
-- Python Data Automation Scripts
-- LLM Evaluation System
-- Code Review QA Repository
 
 ---
 
 ## 📫 Contact
 Email: upendragunti098@gmail.com
+or Upendragunti03@gmail.com
